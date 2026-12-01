@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typewriter Text</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            align-items: center;
+            justify-content: center;
+            display: flex;
+            height:100vh;
+        }
+        .typewriter
+        {
+            font-size: 60px;
+            border-right: 3px solid black;
+            animation: cat 5s steps(24) infinite;
+            white-space: nowrap;
+            overflow: hidden;
+        }
+        @keyframes cat {
+            from{
+             width: 0ch;
+            }
+            to{
+             width: 24ch;
+            }
+        }   
+    </style>
+</head>
+<body>
+    <div class="typewriter">
+        Muideen Akinroye Olawale
+    </div>
+</body>
+</html>

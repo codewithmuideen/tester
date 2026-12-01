@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MacTech Nigeria</title>
+    <link rel="shortcut icon" href="fav.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8f9fa;
+    color: #222;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #064871;
+}
+
+.logo img {
+    width: 150px;
+}
+
+.links ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.links ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.links ul li a:hover {
+    color: #27845b;
+}
+
+.hamburger {
+    display: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+main {
+    min-height: 500px;
+    background: linear-gradient(
+        rgba(0, 35, 65, 0.8),
+        rgba(0, 35, 65, 0.8)
+    ), url("photo.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 8%;
+    color: white;
+}
+
+main h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+    animation: fromLeft 1s ease;
+}
+
+main p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 600px;
+    margin-bottom: 30px;
+    animation: fromRight 1s ease;
+}
+
+main button {
+    display: inline-block;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 5px;
+    background: #27845b;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    margin-right: 12px;
+    transition: 0.3s ease;
+}
+
+main button:hover {
+    background: #064871;
+    transform: translateY(-3px);
+}
+
+/* ABOUT SECTION */
+.about{
+    padding:4% 6%;
+}
+.sam {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap:40px;
+}
+
+.about h1 {
+    width: 100%;
+    text-align: center;
+    font-size: 35px;
+    color: #064871;
+    margin-bottom: 50px;
+}
+
+/* LEFT CONTENT */
+.fromLeft {
+    flex: 1 1 300px;
+    animation: fromLeft 1.2s ease;
+}
+
+.fromLeft h2 {
+    color: #064871;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.fromLeft p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.fromLeft hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 25px 0;
+}
+
+/* RIGHT CONTENT */
+.fromRight {
+    flex: 1 1 300px;
+    animation: fromRight 1.2s ease;
+}
+
+.fromRight img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ANIMATIONS */
+@keyframes fromLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fromRight {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* MOBILE NAVIGATION */
+@media screen and (max-width: 768px) {
+    nav {
+        padding: 20px 5%;
+    }
+
+    .links {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+    }
+}
+
+</style>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="./logo.png" alt="">
+        </div>
+        <div class="links">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">News & Events</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+        <div class="hamburger">
+            <span><i class="fas fa-bars"></i></span>
+        </div>
+    </nav>
+    <main>
+        <h1>Powering Global Innovation</h1>
+        <p>We are MacTech Global Ventures. We partner with visionary 
+            founders to turn bold ideas into category-defining companies.</p>
+    <div class="buttons">
+         <button>Explore</button>
+         <button>Send Us Message</button>
+    </div>
+    </main>
+    <section class="about">
+        <h1>About Us</h1>
+       <div class="sam">
+         <div class="fromLeft">
+            <h2>Our Mission</h2>
+            <p>To empower individuals, businesses, and organizations through innovative
+                 technology solutions, quality digital education, and strategic partnerships. We are committed to
+                 transforming ideas into practical solutions that drive growth, improve efficiency,
+                  and create lasting impact.</p>
+        <hr>
+            <h2>Our Vision</h2>
+            <p>To become a globally recognized technology company, 
+                leading innovation and digital transformation by building 
+                impactful solutions, nurturing future-ready talents, 
+                and empowering businesses to thrive in an ever-evolving digital world.</p>
+        </div>
+        <div class="fromRight">
+            <img src="photo.jpg" alt="MacTech Nigeria">
+        </div>
+       </div>
+    </section>
+</body>
+</html>
