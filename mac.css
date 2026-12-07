@@ -130,3 +130,99 @@ main button{
     border-radius: 10px;
     box-shadow: 0 5px 20px rgba(0,0,0,0.2);
 }
+.services{
+    padding: 80px 8%;
+    text-align: center;
+    background: #f8f9fa;
+}
+.services h2{
+    font-size: 55px;
+    margin-bottom: 20px;
+    color:#27845b;
+    font-weight: 900;
+}
+.services p{
+    font-size: 24px;
+    color:#222;
+    margin-bottom: 30px;
+}
+.service-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 40px;
+    margin-top: 50px;
+}
+.service-card {
+ background: rgb(131, 203, 239);
+ padding: 30px 20px;
+ border-radius: 10px;
+ box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+ transition: 0.3s;
+}
+
+.service-card:hover {
+ transform: translateY(-20px);
+ box-shadow: 10px 8px 20px black;
+ cursor: pointer;
+}
+.service-card h3 {
+ font-size: 25px;
+ margin-bottom: 15px;
+ color:#27845b;
+}
+.service-card p {
+ font-size: 18px;
+ color:#222;
+}
+.service-card i {
+ font-size: 40px;
+ color:#27845b;
+ margin-bottom: 15px;
+}
+ /* NEWSLETTER */
+        .newsletter {
+            padding: 60px 8%;
+            background: #1e3a8a;
+            color: white;
+            text-align: center;
+        }
+
+        .newsletter h2 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .newsletter p {
+            margin-bottom: 25px;
+            color: #dbeafe;
+        }
+
+        .newsletter form {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .newsletter input {
+            padding: 14px;
+            width: 300px;
+            max-width: 100%;
+            border: none;
+            border-radius: 5px;
+            outline: none;
+        }
+
+        .newsletter button {
+            padding: 14px 25px;
+            border: none;
+            border-radius: 5px;
+            background: #facc15;
+            color: #222;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .newsletter button:hover {
+            background: #eab308;
+        }
